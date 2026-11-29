@@ -5,6 +5,7 @@ colors:
 - '#473C37'
 - '#8B6D5E'
 - '#D2D6D5'
+featured?: true
 height: 2815
 sculpture-id: 8349bb15-e7b0-4d5c-a718-71fceec742da
 user-id: 1b5391b8-c7e7-493d-809c-cc8d8491d4f6
