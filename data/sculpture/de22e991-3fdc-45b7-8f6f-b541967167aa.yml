@@ -1,0 +1,19 @@
+id: de22e991-3fdc-45b7-8f6f-b541967167aa
+type: sculpture
+slug: san-martino-bigi
+title: San Martino
+artist-ids:
+- b719d26d-66d3-4b2d-8513-9eb9d65e3e86
+city-id: 0d9fcf53-1465-4c47-9cd0-78d5df58807b
+date: '2005'
+location:
+  latitude: 43.957179
+  longitude: 10.231968
+  precision: 10
+material-ids:
+- cb200a7c-ec52-458c-bc2b-00633fa39eaf
+tag-ids:
+- 3896ed41-4440-40fa-9a21-6903c94fada2
+- 4c322e34-9a51-4a23-ae62-8e335c882325
+- 8edbb59e-b498-4210-9981-8781235cafcd
+- de83a4c2-214e-45fb-a307-c835449e52bf
