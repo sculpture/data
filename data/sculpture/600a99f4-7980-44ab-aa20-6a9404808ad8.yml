@@ -1,0 +1,21 @@
+id: 600a99f4-7980-44ab-aa20-6a9404808ad8
+type: sculpture
+slug: pan-olimpo-vinci
+title: Pan e Olimpo
+artist-ids:
+- f868588f-975b-45d8-86a2-42f9614faea0
+city-id: 4447a9aa-031f-4711-9f31-1ee6786a074b
+date: '1552'
+display-date: 1550-52
+location:
+  latitude: 43.770398
+  longitude: 11.258008
+  precision: 10
+material-ids:
+- cb200a7c-ec52-458c-bc2b-00633fa39eaf
+tag-ids:
+- 5c663cd6-6348-4c33-ba88-0d9152262a9b
+- 6e89ae01-82cd-4f4a-a69d-88b36b51803a
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 8edbb59e-b498-4210-9981-8781235cafcd
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
