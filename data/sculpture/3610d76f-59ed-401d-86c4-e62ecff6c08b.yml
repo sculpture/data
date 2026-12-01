@@ -1,0 +1,22 @@
+id: 3610d76f-59ed-401d-86c4-e62ecff6c08b
+type: sculpture
+slug: lorenzo-bartolini-tomb
+title: Lorenzo Bartolini’s Memorial
+artist-ids:
+- 8c8252ee-b5d1-4c22-93cd-44530858f809
+- ca5375f5-0a2b-4320-9168-54f11261a168
+city-id: 4447a9aa-031f-4711-9f31-1ee6786a074b
+date: '1858'
+location:
+  latitude: 43.768568
+  longitude: 11.262268
+  precision: 10
+material-ids:
+- cb200a7c-ec52-458c-bc2b-00633fa39eaf
+tag-ids:
+- 18d2fd29-8838-4290-a343-39182ae9b445
+- 59e1c5cc-4934-4b56-bcf8-b0df0ba8128f
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 88a0e756-4193-4ff2-9d96-f1844c05f5e5
+- 8edbb59e-b498-4210-9981-8781235cafcd
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
