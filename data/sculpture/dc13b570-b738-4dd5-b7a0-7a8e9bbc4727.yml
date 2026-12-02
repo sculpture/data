@@ -1,0 +1,20 @@
+id: dc13b570-b738-4dd5-b7a0-7a8e9bbc4727
+type: sculpture
+slug: telesculpture-takis-1960
+title: Telesculpture 1960
+artist-ids:
+- b8104676-53e9-45d2-9df0-7b0c26420e04
+city-id: 056d3674-595a-4762-8fcc-29d1d6ed4f43
+date: '1960'
+location:
+  latitude: 45.498522
+  longitude: -73.5794
+  precision: 10
+material-ids:
+- 2e85dfa0-1256-4ff9-aab4-cba270b8e984
+- 32495469-6b62-477a-b272-a0e4e2c0e5c9
+- c90a98bd-a424-47a7-bff5-4e618ee03b3e
+tag-ids:
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 85105298-6047-4f80-88ec-76aa0b77d815
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
