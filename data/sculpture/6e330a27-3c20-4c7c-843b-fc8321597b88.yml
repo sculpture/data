@@ -1,0 +1,14 @@
+id: 6e330a27-3c20-4c7c-843b-fc8321597b88
+type: sculpture
+slug: orange-functional-arrechea
+title: Orange Functional
+artist-ids:
+- 9aad2ecb-4194-4665-931e-359a37d6c267
+city-id: 3da56e2b-a7f6-41ce-9f60-228a6196dd5c
+date: '2022'
+location:
+  latitude: 43.646289
+  longitude: -79.34968
+  precision: 10
+material-ids:
+- 5b57dc64-a77c-4c26-89ac-4caf78d2bcab
