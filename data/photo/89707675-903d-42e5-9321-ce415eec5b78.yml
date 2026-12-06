@@ -1,10 +1,11 @@
 id: 89707675-903d-42e5-9321-ce415eec5b78
 type: photo
-captured-at: 2026-12-05T21:00:39Z
+captured-at: 2023-05-03T13:00:39Z
 colors:
 - '#847768'
 - '#AAA39C'
 - '#CAC9CA'
+featured?: true
 height: 4500
 sculpture-id: 4929ae89-2c70-44f0-a9ce-4ea727ad1add
 user-id: 1b5391b8-c7e7-493d-809c-cc8d8491d4f6
