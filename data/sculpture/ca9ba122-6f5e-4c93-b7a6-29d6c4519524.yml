@@ -1,0 +1,18 @@
+id: ca9ba122-6f5e-4c93-b7a6-29d6c4519524
+type: sculpture
+slug: putti-carniola
+title: Putti
+artist-ids:
+- 3695252c-0b06-46ee-8228-0f0338f15cef
+city-id: 2aea5283-47dc-4233-abd6-892e67c1b762
+date: '1636'
+display-date: c.1636
+location:
+  latitude: 45.445132
+  longitude: 10.99963
+  precision: 10
+material-ids:
+- cb200a7c-ec52-458c-bc2b-00633fa39eaf
+tag-ids:
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
