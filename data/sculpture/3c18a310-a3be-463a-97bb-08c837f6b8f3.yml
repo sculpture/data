@@ -1,0 +1,21 @@
+id: 3c18a310-a3be-463a-97bb-08c837f6b8f3
+type: sculpture
+slug: despertar-almeida
+title: Despertar
+artist-ids:
+- 0ae4a81e-8b45-48c2-bc52-949c3122cc0a
+city-id: 27c000eb-9c02-49da-9657-4974c3cb8fa2
+date: '1921'
+display-date: 1911-21
+location:
+  latitude: 38.714765
+  longitude: -9.159257
+  precision: 10
+material-ids:
+- cb200a7c-ec52-458c-bc2b-00633fa39eaf
+tag-ids:
+- 2d488599-d808-40db-80a2-88b41c7bdb67
+- 5c663cd6-6348-4c33-ba88-0d9152262a9b
+- 7710cd5d-6c82-4bde-be18-1e7d22fbaa1c
+- 7bd0ecbd-b646-466a-95cb-42eebacc6072
+title-en: Awakening
