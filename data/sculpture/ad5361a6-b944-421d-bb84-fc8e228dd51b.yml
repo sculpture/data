@@ -1,0 +1,17 @@
+id: ad5361a6-b944-421d-bb84-fc8e228dd51b
+type: sculpture
+slug: johannes-gutenberg-aaltonen
+title: Johannes Gutenberg
+artist-ids:
+- 6c415c22-af7b-4d96-958b-2d657fd519a7
+city-id: 2403addf-adc5-44b5-9d38-2fd1c581d3a5
+display-date: '1962'
+location:
+  latitude: 50.003813
+  longitude: 8.270587
+  precision: 10
+material-ids:
+- 590bc2f1-fd09-4c83-96da-39fa51cef820
+tag-ids:
+- 18d2fd29-8838-4290-a343-39182ae9b445
+- 981f0f0b-7f88-43af-b1d6-1ed2653e71ae
