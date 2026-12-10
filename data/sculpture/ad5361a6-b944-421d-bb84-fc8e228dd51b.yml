@@ -7,8 +7,8 @@ artist-ids:
 city-id: 2403addf-adc5-44b5-9d38-2fd1c581d3a5
 date: '1962'
 location:
-  latitude: 49.99908
-  longitude: 8.275101
+  latitude: 49.999611
+  longitude: 8.275059
   precision: 10
 material-ids:
 - 590bc2f1-fd09-4c83-96da-39fa51cef820
