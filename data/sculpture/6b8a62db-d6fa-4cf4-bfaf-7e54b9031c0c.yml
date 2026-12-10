@@ -1,0 +1,17 @@
+id: 6b8a62db-d6fa-4cf4-bfaf-7e54b9031c0c
+type: sculpture
+slug: jean-pierre-cros-mayrevieille
+title: Jean-Pierre Cros-Mayrevieille
+artist-ids:
+- 6c702d6a-66fe-4e57-b47d-9e202244e53e
+city-id: 15a6aa3a-175f-48c5-88be-3b64f6c2656a
+date: '1910'
+location:
+  latitude: 43.216334
+  longitude: 2.353878
+  precision: 10
+material-ids:
+- 32e654d5-80d8-4ce8-b90a-dc2409a981bc
+tag-ids:
+- 18d2fd29-8838-4290-a343-39182ae9b445
+- a480972c-30b4-4a66-ae34-3c3e61a801ca
