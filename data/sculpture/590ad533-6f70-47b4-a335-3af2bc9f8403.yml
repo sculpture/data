@@ -1,0 +1,14 @@
+id: 590ad533-6f70-47b4-a335-3af2bc9f8403
+type: sculpture
+slug: arc-de-triomphe-huet
+title: Arc De Triomphe
+artist-ids:
+- 896e8d1b-287c-451d-ba09-e8cc08deb2de
+city-id: 91ff22e1-f94a-415a-86f5-b4bd02203ca7
+date: '1967'
+location:
+  latitude: 49.279089
+  longitude: -122.920179
+  precision: 10
+material-ids:
+- 295447b1-9e9f-4bb5-8eeb-37a5ae10394c
