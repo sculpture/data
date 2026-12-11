@@ -1,0 +1,19 @@
+id: d109056d-372e-4dec-892f-9f5ce94b3e58
+type: sculpture
+slug: marriage-tree-vancouver
+title: Marriage Tree
+artist-ids:
+- c9698bb5-bf2d-43fd-9a6c-0dc861f8e00a
+city-id: e306041b-710d-4c12-a164-ad8f5f09c61c
+date: '2000'
+location:
+  latitude: 49.289588
+  longitude: -123.128455
+  precision: 10
+material-ids:
+- 0d63dfd2-b637-471f-8c6b-1262b0085fb8
+- 2e85dfa0-1256-4ff9-aab4-cba270b8e984
+tag-ids:
+- 16cfefb7-0c34-415d-b7df-45c3abc95a90
+- bbcb416f-d400-4a07-8a83-79a445209a57
+- cdc24fb3-62bd-4409-803c-e139bf2e9a5d
