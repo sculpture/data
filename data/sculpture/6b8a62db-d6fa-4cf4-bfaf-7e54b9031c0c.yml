@@ -7,8 +7,8 @@ artist-ids:
 city-id: 15a6aa3a-175f-48c5-88be-3b64f6c2656a
 date: '1910'
 location:
-  latitude: 43.206398
-  longitude: 2.363952
+  latitude: 43.206777
+  longitude: 2.364274
   precision: 10
 material-ids:
 - 32e654d5-80d8-4ce8-b90a-dc2409a981bc
