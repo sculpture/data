@@ -1,0 +1,19 @@
+id: b621c200-cf3f-46df-b9ec-399eec8136da
+type: sculpture
+slug: sedna-ruben
+title: Sedna
+artist-ids:
+- 8067917a-7e0c-4587-9b90-1b050626440c
+city-id: 3da56e2b-a7f6-41ce-9f60-228a6196dd5c
+date: '1990'
+display-date: c. 1990
+location:
+  latitude: 43.653607
+  longitude: -79.392512
+  precision: 10
+material-ids:
+- 0e188a8a-d083-4b9e-822e-c9bf27f6d61a
+tag-ids:
+- 6e89ae01-82cd-4f4a-a69d-88b36b51803a
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
