@@ -1,0 +1,17 @@
+id: a8736d7e-4938-46e3-87b4-b69303676687
+type: sculpture
+slug: gaakstalas-totem
+title: Ga'akstalas
+artist-ids:
+- 455eab16-d75d-4791-8c6f-f32d5bf73cfa
+- cb6d8fa4-b6a6-4611-97c4-a41c46c116d6
+city-id: e306041b-710d-4c12-a164-ad8f5f09c61c
+date: '1991'
+location:
+  latitude: 49.304258
+  longitude: -123.144252
+  precision: 10
+material-ids:
+- d10b6251-79c5-4fc3-b359-a45e7e3ce9b5
+tag-ids:
+- cade9829-ef07-4263-827c-a161323c585f
