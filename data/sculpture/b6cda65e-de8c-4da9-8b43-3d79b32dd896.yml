@@ -1,0 +1,22 @@
+id: b6cda65e-de8c-4da9-8b43-3d79b32dd896
+type: sculpture
+slug: moses-copy-ammannati
+title: Moses (copy)
+artist-ids:
+- 79d7ac7e-6b91-4147-a618-6738f5f0df3d
+city-id: 4447a9aa-031f-4711-9f31-1ee6786a074b
+date: '1555'
+display-date: 1540-55
+location:
+  latitude: 43.770398
+  longitude: 11.258008
+  precision: 10
+material-ids:
+- cb200a7c-ec52-458c-bc2b-00633fa39eaf
+note: 'copy of Michelangelo''s Moses '
+tag-ids:
+- 2d488599-d808-40db-80a2-88b41c7bdb67
+- 3e78d325-8938-49e8-8be1-e5fbb1425c9c
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
+- e231b618-b7c1-4206-988c-813c2964e1a5
