@@ -1,0 +1,21 @@
+id: 99499ae3-393d-4316-9d2c-80560db95ae8
+type: sculpture
+slug: michelangelo-bust-volterra
+title: Michelangelo
+artist-ids:
+- 2f5d8c8d-9f9c-4d25-bed8-bd824bc39bca
+city-id: 4447a9aa-031f-4711-9f31-1ee6786a074b
+date: '1564'
+display-date: c.1564
+location:
+  latitude: 43.770398
+  longitude: 11.258008
+  precision: 10
+material-ids:
+- 32e654d5-80d8-4ce8-b90a-dc2409a981bc
+tag-ids:
+- 18d2fd29-8838-4290-a343-39182ae9b445
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 88a0e756-4193-4ff2-9d96-f1844c05f5e5
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
+- b078f909-a131-4d37-8b36-59061078b159
