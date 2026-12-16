@@ -1,0 +1,18 @@
+id: 92ea92ad-d42a-4451-9f94-0196fdb7ae54
+type: sculpture
+slug: san-bruno-arce
+title: San Bruno
+artist-ids:
+- b4b1ce1c-6188-4642-87dd-6ab496ea6e10
+city-id: 979387ae-7c17-49e7-9c4c-bff9fe441bc0
+date: '1641'
+location:
+  latitude: 36.682065
+  longitude: -6.141049
+  precision: 10
+material-ids:
+- d0e544f1-8f9a-4225-acc0-39833a263af0
+tag-ids:
+- 2d488599-d808-40db-80a2-88b41c7bdb67
+- 3896ed41-4440-40fa-9a21-6903c94fada2
+- de83a4c2-214e-45fb-a307-c835449e52bf
