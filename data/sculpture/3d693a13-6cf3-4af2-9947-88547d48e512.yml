@@ -5,8 +5,8 @@ title: Alegoria zdrowia
 artist-ids:
 - a3d6d80d-13fe-49df-b080-871f789c2fa1
 city-id: 6d6dcac9-a2b6-4721-97a0-4cac09df471c
-date: '1720'
-display-date: 1720s
+date: '1693'
+display-date: 1681-93
 location:
   latitude: 52.164958
   longitude: 21.090277
@@ -16,3 +16,4 @@ material-ids:
 tag-ids:
 - 4c322e34-9a51-4a23-ae62-8e335c882325
 - 9f63b713-73f7-46b1-9a00-5f35064e4c04
+title-en: Allegory of health
