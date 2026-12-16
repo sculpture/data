@@ -1,0 +1,18 @@
+id: 136a948c-e5a9-47b5-a30b-0170a409c6e7
+type: sculpture
+slug: najezdzcy-micek
+title: Najeźdźcy
+artist-ids:
+- aee49002-af99-4ef5-b907-eb68a3b1e6a6
+city-id: 79bfa5b7-411c-45c7-9dba-1903b4235a4f
+date: '2022'
+location:
+  latitude: 50.870594
+  longitude: 20.627868
+  precision: 10
+material-ids:
+- a267fb56-e090-4da4-b72c-152f966877d9
+- c86513c4-3992-4520-a112-e7d1e5a89a95
+tag-ids:
+- 16cfefb7-0c34-415d-b7df-45c3abc95a90
+title-en: Invaders
