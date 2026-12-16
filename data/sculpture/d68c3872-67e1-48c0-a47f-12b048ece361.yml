@@ -1,0 +1,20 @@
+id: d68c3872-67e1-48c0-a47f-12b048ece361
+type: sculpture
+slug: maria-magdalena-sandomierz
+title: św. Maria Magdalena
+artist-ids:
+- a3d6d80d-13fe-49df-b080-871f789c2fa1
+city-id: 40dd465e-0f69-4976-aca4-03c60b8bf585
+date: '1775'
+display-date: 1750-75
+location:
+  latitude: 50.676838
+  longitude: 21.750735
+  precision: 10
+material-ids:
+- d0e544f1-8f9a-4225-acc0-39833a263af0
+tag-ids:
+- 3896ed41-4440-40fa-9a21-6903c94fada2
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
+- de83a4c2-214e-45fb-a307-c835449e52bf
