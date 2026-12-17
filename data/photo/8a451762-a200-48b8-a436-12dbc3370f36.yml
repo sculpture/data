@@ -5,6 +5,7 @@ colors:
 - '#535747'
 - '#8F8675'
 - '#C3C2BE'
+featured?: true
 height: 4000
 sculpture-id: dfc5331e-3360-4bbf-82b7-bb840e47275c
 user-id: 1b5391b8-c7e7-493d-809c-cc8d8491d4f6
