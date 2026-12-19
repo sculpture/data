@@ -1,0 +1,17 @@
+id: c0f42195-6c14-479c-b874-ae13ec568d1e
+type: sculpture
+slug: intelligence-tonetti
+title: Intelligence
+artist-ids:
+- 91ad1141-1e18-45e3-bab7-fea7875b4f8d
+city-id: 3da56e2b-a7f6-41ce-9f60-228a6196dd5c
+date: '1912'
+location:
+  latitude: 43.747285
+  longitude: -79.192102
+  precision: 10
+material-ids:
+- cb200a7c-ec52-458c-bc2b-00633fa39eaf
+tag-ids:
+- 8edbb59e-b498-4210-9981-8781235cafcd
+- 9f63b713-73f7-46b1-9a00-5f35064e4c04
