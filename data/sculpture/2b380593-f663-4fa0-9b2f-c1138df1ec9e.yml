@@ -1,0 +1,19 @@
+id: 2b380593-f663-4fa0-9b2f-c1138df1ec9e
+type: sculpture
+slug: poulet-une-patte-cesar
+title: Poulet sur une patte
+artist-ids:
+- 679b234f-2f30-4884-ae65-b51164607ff5
+city-id: 056d3674-595a-4762-8fcc-29d1d6ed4f43
+date: '1959'
+location:
+  latitude: 45.498522
+  longitude: -73.5794
+  precision: 10
+material-ids:
+- 8e7a35d8-0d51-4fe8-8754-d9b2af870d70
+tag-ids:
+- 5e46697e-16c7-4478-a438-202749e4888d
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
+- b982214e-52f9-48b0-b977-4a4359b49fdb
