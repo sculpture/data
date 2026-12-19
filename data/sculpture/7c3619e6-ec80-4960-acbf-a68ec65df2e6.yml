@@ -1,0 +1,19 @@
+id: 7c3619e6-ec80-4960-acbf-a68ec65df2e6
+type: sculpture
+slug: jeronimos-monastery-south-portal
+title: Jerónimos Monastery South Portal
+artist-ids:
+- 17deb9f7-b4db-4c64-99c0-d85f5766d309
+city-id: 27c000eb-9c02-49da-9657-4974c3cb8fa2
+date: '1518'
+display-date: 1516-18
+location:
+  latitude: 38.69738
+  longitude: -9.206758
+  precision: 10
+material-ids:
+- 0fa48f43-3f62-418e-9b22-12e0f80a32a1
+tag-ids:
+- 16cfefb7-0c34-415d-b7df-45c3abc95a90
+- 22f35a04-d625-43f8-bc7d-832314d91fb7
+- 3896ed41-4440-40fa-9a21-6903c94fada2
