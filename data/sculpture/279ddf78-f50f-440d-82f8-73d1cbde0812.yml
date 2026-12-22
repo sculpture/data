@@ -1,0 +1,15 @@
+id: 279ddf78-f50f-440d-82f8-73d1cbde0812
+type: sculpture
+slug: rose-window-orvieto
+title: Rose window
+artist-ids:
+- 62fd3f03-3ccc-4e28-8688-2147367d65e2
+city-id: 6f6f1ffd-8616-431e-9d18-dc9dd8af38c5
+date: '1380'
+display-date: 1354-80
+location:
+  latitude: 42.71683
+  longitude: 12.113123
+  precision: 10
+material-ids:
+- cb200a7c-ec52-458c-bc2b-00633fa39eaf
