@@ -1,0 +1,16 @@
+id: 6650097c-e789-4103-8920-47497eef142d
+type: sculpture
+slug: portale-teatro-carlo-goldoni
+title: Portale teatro Carlo Goldoni
+artist-ids:
+- e7588070-09d1-4e81-b009-dc4793774a9f
+city-id: bcb9abaf-9a1a-48e6-b8bc-ead5b3139b61
+date: '1979'
+location:
+  latitude: 45.436314
+  longitude: 12.335308
+  precision: 10
+material-ids:
+- 32e654d5-80d8-4ce8-b90a-dc2409a981bc
+tag-ids:
+- e78083c3-6cf7-41f2-95b5-5c4fad650664
