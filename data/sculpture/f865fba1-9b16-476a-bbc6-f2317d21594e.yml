@@ -1,0 +1,19 @@
+id: f865fba1-9b16-476a-bbc6-f2317d21594e
+type: sculpture
+slug: circle-triangle-square
+title: Circle Triangle Square
+artist-ids:
+- 9b77b571-5af8-4dd0-ae22-5ea759506799
+city-id: 3da56e2b-a7f6-41ce-9f60-228a6196dd5c
+date: '2013'
+display-date: c.2013
+location:
+  latitude: 43.737539
+  longitude: -79.4695
+  precision: 10
+material-ids:
+- 92d0b7fb-ecf0-485c-a0d5-8cced3400cad
+tag-ids:
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
+- da1c0095-de6b-46ef-a325-aee17c6e9cdd
