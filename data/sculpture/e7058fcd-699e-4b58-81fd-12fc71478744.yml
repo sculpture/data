@@ -1,0 +1,16 @@
+id: e7058fcd-699e-4b58-81fd-12fc71478744
+type: sculpture
+slug: relevant-kostanjevic
+title: Relevant
+artist-ids:
+- cd741dc1-6247-44dc-88e7-179e161803ad
+city-id: bcb9abaf-9a1a-48e6-b8bc-ead5b3139b61
+date: '2024'
+location:
+  latitude: 45.442033
+  longitude: 12.333355
+  precision: 10
+material-ids:
+- c86513c4-3992-4520-a112-e7d1e5a89a95
+tag-ids:
+- da1c0095-de6b-46ef-a325-aee17c6e9cdd
