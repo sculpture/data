@@ -1,0 +1,19 @@
+id: 55c5a652-accb-4a45-bc90-ec289380be5d
+type: sculpture
+slug: sky-cathedral
+title: Sky Cathedral
+artist-ids:
+- 1e232b2a-d5ff-4001-aa06-b85f41badb9b
+city-id: 056d3674-595a-4762-8fcc-29d1d6ed4f43
+date: '1973'
+display-date: 1966-73
+location:
+  latitude: 45.498522
+  longitude: -73.5794
+  precision: 10
+material-ids:
+- 449582e6-6741-4441-a519-81e7c5591f96
+tag-ids:
+- 19a145a4-7dd4-4861-8082-95b6261844de
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
