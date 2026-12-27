@@ -1,0 +1,20 @@
+id: 9561e447-fb45-4a1e-8fa7-a8368e580385
+type: sculpture
+slug: dollard-des-ormeaux
+title: Dollard des Ormeaux
+artist-ids:
+- f6ba5000-2ac9-4069-bee4-09ca21d36852
+city-id: 576ee3f9-e16c-4398-90f2-2688031f8c8f
+date: '1916'
+location:
+  latitude: 45.429535
+  longitude: -75.698906
+  precision: 10
+material-ids:
+- 32e654d5-80d8-4ce8-b90a-dc2409a981bc
+tag-ids:
+- 16cfefb7-0c34-415d-b7df-45c3abc95a90
+- 5be20202-3d26-474b-bc9e-b27ec5de1b09
+- 6357f79b-9010-443c-bf4e-1fe3dddd3649
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
