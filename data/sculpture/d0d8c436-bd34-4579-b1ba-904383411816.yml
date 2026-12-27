@@ -1,0 +1,21 @@
+id: d0d8c436-bd34-4579-b1ba-904383411816
+type: sculpture
+slug: capitoline-venus-grimani
+title: Capitoline Venus
+artist-ids:
+- abbc0dcb-ac03-4dd8-af23-974cd5ae7c6f
+city-id: bcb9abaf-9a1a-48e6-b8bc-ead5b3139b61
+date: '0175'
+display-date: 2nd half of II c.
+location:
+  latitude: 45.437008
+  longitude: 12.342221
+  precision: 10
+material-ids:
+- cb200a7c-ec52-458c-bc2b-00633fa39eaf
+note: restoration c.1500 attributed to Tiziano Aspetti
+tag-ids:
+- 3e78d325-8938-49e8-8be1-e5fbb1425c9c
+- 5c663cd6-6348-4c33-ba88-0d9152262a9b
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
