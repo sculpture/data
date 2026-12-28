@@ -1,0 +1,20 @@
+id: 77c0a637-6d24-4ad5-bce4-6a261f8b01aa
+type: sculpture
+slug: study-girl-wyle
+title: 'Study for a Girl '
+artist-ids:
+- ace1f5d4-d008-45de-9b78-fa7ebf47f733
+city-id: 056d3674-595a-4762-8fcc-29d1d6ed4f43
+date: '1926'
+display-date: c. 1926
+location:
+  latitude: 45.498522
+  longitude: -73.5794
+  precision: 10
+material-ids:
+- 2931c09f-312d-49ff-a29f-76a8f13c7f21
+tag-ids:
+- 2094ee30-7294-478e-b118-b3fd48a7c570
+- 5c663cd6-6348-4c33-ba88-0d9152262a9b
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
