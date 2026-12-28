@@ -1,0 +1,20 @@
+id: ad859375-2faf-491d-beeb-5e74de459cfe
+type: sculpture
+slug: angel-lamparero-cadiz
+title: Ángel lamparero
+artist-ids:
+- a3d6d80d-13fe-49df-b080-871f789c2fa1
+city-id: 98303212-89e1-46b3-84aa-1932d4b0b8e7
+date: '1750'
+display-date: XVIII c.
+location:
+  latitude: 36.529
+  longitude: -6.295289
+  precision: 10
+material-ids:
+- d0e544f1-8f9a-4225-acc0-39833a263af0
+tag-ids:
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
+- cd7f362d-e253-4dd7-9230-d77536d7dd4e
+- e7c0d105-ed1d-4e46-8cd8-a5153a2a784d
