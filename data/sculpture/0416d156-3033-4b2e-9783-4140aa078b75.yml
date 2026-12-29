@@ -1,0 +1,21 @@
+id: 0416d156-3033-4b2e-9783-4140aa078b75
+type: sculpture
+slug: woman-stting-bed-segal
+title: Woman Sitting on a Bed
+artist-ids:
+- d74e7d14-e1b0-47e3-a523-62e3679cbb37
+city-id: 056d3674-595a-4762-8fcc-29d1d6ed4f43
+date: '1993'
+location:
+  latitude: 45.498522
+  longitude: -73.5794
+  precision: 10
+material-ids:
+- 1df5830e-aa31-460c-a366-f07356994824
+- 449582e6-6741-4441-a519-81e7c5591f96
+- 9ff2389a-641e-41db-9c2c-7a740b4c7d6a
+tag-ids:
+- 2d488599-d808-40db-80a2-88b41c7bdb67
+- 6f13c768-5619-419e-97af-60440cab7f89
+- 9010cc4c-c852-4176-a7fe-04f0885fcffc
+title-en: Femme assise sur un lit
