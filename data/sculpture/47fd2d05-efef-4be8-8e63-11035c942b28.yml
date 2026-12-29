@@ -1,0 +1,19 @@
+id: 47fd2d05-efef-4be8-8e63-11035c942b28
+type: sculpture
+slug: niederwald-monument
+title: Niederwald monument
+artist-ids:
+- 4f9b7254-924a-4c30-a64d-d08cfd85cc6e
+city-id: 97908e66-4c76-46ae-a95d-a3713f4af0fb
+date: '1883'
+display-date: 1871-83
+location:
+  latitude: 49.981127
+  longitude: 7.89988
+  precision: 10
+material-ids:
+- 32e654d5-80d8-4ce8-b90a-dc2409a981bc
+- a267fb56-e090-4da4-b72c-152f966877d9
+tag-ids:
+- 16cfefb7-0c34-415d-b7df-45c3abc95a90
+- 9f63b713-73f7-46b1-9a00-5f35064e4c04
