@@ -7,8 +7,8 @@ artist-ids:
 city-id: 3da56e2b-a7f6-41ce-9f60-228a6196dd5c
 date: '2026'
 location:
-  latitude: 43.646289
-  longitude: -79.34968
+  latitude: 43.646166
+  longitude: -79.345259
   precision: 50
 material-ids:
 - c4fa4ee9-b158-4972-9a54-d80dacc91203
