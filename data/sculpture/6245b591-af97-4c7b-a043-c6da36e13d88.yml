@@ -8,8 +8,8 @@ artist-ids:
 city-id: 1fdb5dee-c0b5-4bfe-af7f-37cb4ab53aef
 date: '1999'
 location:
-  latitude: 37.560922
-  longitude: 126.981139
+  latitude: 37.560994
+  longitude: 126.981396
   precision: 10
 material-ids:
 - 2e85dfa0-1256-4ff9-aab4-cba270b8e984
