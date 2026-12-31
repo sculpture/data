@@ -1,0 +1,15 @@
+id: ab1f9cc8-af90-4805-9ea7-886615110a18
+type: sculpture
+slug: sown-myles-archer
+title: Sown
+artist-ids:
+- 21714685-a1d1-47fe-97f1-71509cb055ef
+- 7e6870fe-a76e-4d63-9ea5-827ab28bf4d9
+city-id: f9c024e8-751c-42ed-a8b7-10609bb78906
+date: '2021'
+location:
+  latitude: 44.756948
+  longitude: -79.882709
+  precision: 49
+material-ids:
+- 2e85dfa0-1256-4ff9-aab4-cba270b8e984
