@@ -1,0 +1,18 @@
+id: e8d85667-4172-4fb0-abfc-ca158142a2fb
+type: sculpture
+slug: universal-stopper
+title: Universal Stopper
+artist-ids:
+- 2cd6b3d7-ca28-4609-9166-0c07f26c0277
+city-id: 4e675dad-4100-47c4-933c-2dd2f7f8eaf7
+date: '2023'
+location:
+  latitude: 44.015471
+  longitude: -77.289687
+  precision: 10
+material-ids:
+- 958cce1f-9219-40b7-b6cf-e6adf5016125
+- 95a48ae8-6d9b-4ae1-8704-f9685d804a35
+tag-ids:
+- 91dc9534-fac3-4f77-aaa1-5a701b6ab79b
+- cdc24fb3-62bd-4409-803c-e139bf2e9a5d
