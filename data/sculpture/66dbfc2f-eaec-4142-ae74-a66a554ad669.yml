@@ -1,0 +1,18 @@
+id: 66dbfc2f-eaec-4142-ae74-a66a554ad669
+type: sculpture
+slug: peter-sebastian-paul
+title: St Peter, St Sebastian, St Paul
+artist-ids:
+- c1d1a8ee-5249-42df-9dc4-740021044f45
+city-id: 4caaf18b-6eea-482a-b6cd-5c5a06453ae6
+date: '1516'
+display-date: 1512-16
+location:
+  latitude: 37.879119
+  longitude: -4.780769
+  precision: 10
+tag-ids:
+- 3896ed41-4440-40fa-9a21-6903c94fada2
+- 4c322e34-9a51-4a23-ae62-8e335c882325
+- c4d43f20-6227-4d28-a802-ac07639375bf
+- de83a4c2-214e-45fb-a307-c835449e52bf
