@@ -7,11 +7,12 @@ artist-ids:
 city-id: 1fdb5dee-c0b5-4bfe-af7f-37cb4ab53aef
 date: '1978'
 location:
-  latitude: 37.56215
-  longitude: 126.979992
+  latitude: 37.561419
+  longitude: 126.981011
   precision: 10
 material-ids:
 - 32e654d5-80d8-4ce8-b90a-dc2409a981bc
 tag-ids:
 - 16cfefb7-0c34-415d-b7df-45c3abc95a90
 - 176d1080-3cc3-41e0-b103-11b1df7b1288
+- bbcb416f-d400-4a07-8a83-79a445209a57
