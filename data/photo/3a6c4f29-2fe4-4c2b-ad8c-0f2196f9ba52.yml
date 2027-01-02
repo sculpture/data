@@ -1,10 +1,12 @@
 id: 3a6c4f29-2fe4-4c2b-ad8c-0f2196f9ba52
 type: photo
-captured-at: 2027-01-02T11:49:23Z
+captured-at: 2024-05-07T11:49:23Z
 colors:
 - '#4B3A2B'
 - '#988670'
 - '#D4C6B6'
+featured?: true
 height: 4800
+sculpture-id: f3e03d53-cd19-4152-8b79-ef0bd55da146
 user-id: 1b5391b8-c7e7-493d-809c-cc8d8491d4f6
 width: 3326
